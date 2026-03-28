@@ -14,6 +14,9 @@ public abstract class TheKnightCard(int cost, int soulCost, CardType type, CardR
 	//Normal art: 1000x760 (Using 500x380 should also work, it will simply be scaled.)
 	//Full art: 606x852
 	public override string CustomPortraitPath => $"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".BigCardImagePath();
+	
+	public IEnumerable<TheKnightCardTags> KnightTags { get; }
+
 
 	//Smaller variants of card images for efficiency:
 	//Smaller variant of fullart: 250x350

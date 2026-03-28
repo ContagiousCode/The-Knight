@@ -1,4 +1,6 @@
 {
-  "THEKNIGHT-SLASH.description": "Deal DAMAGE damage.",
-  "THEKNIGHT-SLASH.title": "Slash"
+  "THEKNIGHT-STRIKE_KNIGHT.description": "Deal {Damage:diff()} damage with your [gold]Nail[/gold].",
+  "THEKNIGHT-STRIKE_KNIGHT.title": "Strike",
+  "THEKNIGHT-DEFEND_KNIGHT.description": "Gain {Block:diff()} block.",
+  "THEKNIGHT-DEFEND_KNIGHT.title": "Defend"
 }

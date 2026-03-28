@@ -5,6 +5,8 @@ using MegaCrit.Sts2.Core.Entities.Characters;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Cards;
 using MegaCrit.Sts2.Core.Models.Relics;
+using TheKnight.TheKnightCode.Cards.Attacks;
+using TheKnight.TheKnightCode.Cards.Skills;
 
 namespace TheKnight.TheKnightCode.Character;
 
@@ -13,28 +15,33 @@ namespace TheKnight.TheKnightCode.Character;
 
 public class TheKnight : PlaceholderCharacterModel {
 	public const string CharacterId = "TheKnight";
-
+	
 	public static readonly Color Color = new("ffffff");
-
 	public override Color NameColor => Color;
 	public override CharacterGender Gender => CharacterGender.Neutral;
 	public override int StartingHp => 70;
+	
+	private static int NailLevel = 1;
+	public static int NailDamage = 5;
+	public static int MaxSoul = 99;
+	public static int CurrentSoul;
+	
 
 	public override IEnumerable<CardModel> StartingDeck => [
-		ModelDb.Card<StrikeIronclad>(),
-		ModelDb.Card<StrikeIronclad>(),
-		ModelDb.Card<StrikeIronclad>(),
-		ModelDb.Card<StrikeIronclad>(),
-		ModelDb.Card<StrikeIronclad>(),
-		ModelDb.Card<DefendIronclad>(),
-		ModelDb.Card<DefendIronclad>(),
-		ModelDb.Card<DefendIronclad>(),
-		ModelDb.Card<DefendIronclad>(),
-		ModelDb.Card<DefendIronclad>()
+		ModelDb.Card<StrikeKnight>(),
+		ModelDb.Card<StrikeKnight>(),
+		ModelDb.Card<StrikeKnight>(),
+		ModelDb.Card<StrikeKnight>(),
+		ModelDb.Card<StrikeKnight>(),
+		ModelDb.Card<DefendKnight>(),
+		ModelDb.Card<DefendKnight>(),
+		ModelDb.Card<DefendKnight>(),
+		ModelDb.Card<DefendKnight>(),
+		ModelDb.Card<DefendKnight>()
 	];
 
 	public override IReadOnlyList<RelicModel> StartingRelics => [
-		ModelDb.Relic<BurningBlood>()
+		ModelDb.Relic<PrismaticGem>()
 	];
 
 	public override CardPoolModel CardPool => ModelDb.CardPool<TheKnightCardPool>();
